@@ -51,7 +51,7 @@
     "editor.findMatchBorder": "#5966cc",
     "editor.findMatchHighlightBackground": "#5966cc93",
     "editor.findMatchHighlightBorder": "#ffffff30",
-    "editor.foldBackground": "#0e0d1a",
+    "editor.foldBackground": "#0e0d1a00",
     "editor.foreground": "#dddfe9",
     // "editor.findRangeHighlightBackground": "#ff0000",
     // "editor.wordHighlightTextBackground": "#ff0000",
